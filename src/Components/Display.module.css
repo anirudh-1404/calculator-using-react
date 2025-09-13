@@ -1,0 +1,11 @@
+.display input {
+  width: 100%;
+  padding: 15px;
+  font-size: 1.4rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  background: #f9f9f9;
+  box-shadow: inset 4px 4px 8px #c9ccd3, inset -4px -4px 8px #ffffff;
+  text-align: right;
+}

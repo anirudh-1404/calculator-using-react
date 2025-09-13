@@ -1,0 +1,55 @@
+/* Buttons Grid Layout */
+.buttons-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+  width: 100%;
+  max-width: 350px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Common Button Styles */
+.btn-names {
+  padding: 18px;
+  font-size: 1.4rem;
+  font-weight: bold;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  background: linear-gradient(145deg, #f1f3f6, #dce0e6);
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.15),
+              -4px -4px 8px rgba(255, 255, 255, 0.7);
+}
+
+/* Click Effect */
+.btn-names:active {
+  transform: scale(0.92);
+  box-shadow: inset 4px 4px 6px rgba(0, 0, 0, 0.2),
+              inset -4px -4px 6px rgba(255, 255, 255, 0.6);
+}
+
+/* Special Info Buttons (Operators, etc.) */
+.btn-info {
+  background: #6c63ff;
+  color: #fff;
+  box-shadow: 4px 4px 8px rgba(108, 99, 255, 0.4),
+              -4px -4px 8px rgba(255, 255, 255, 0.6);
+}
+
+.btn-info:hover {
+  background: #5548d6;
+}
+
+/* Make '=' Stand Out */
+.btn-names:nth-child(17) {
+  grid-column: span 2; /* Make '=' button wider */
+  background: #ff6b6b;
+  color: #fff;
+}
+
+.btn-names:nth-child(17):hover {
+  background: #e04848;
+}
